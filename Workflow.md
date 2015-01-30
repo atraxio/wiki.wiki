@@ -8,7 +8,7 @@ Fixing an Issue
 
 4. **Create a pull request**. Again, provide a concise but descriptive title to provide context on what the pull request does (GitHub uses your last commit message by default). 
 
-   In the body of the pull request, **reference the issue you want to fix** using GitHub's [keywords for closing issues](https://help.github.com/articles/closing-issues-via-commit-messages/#keywords-for-closing-issues) and describe what the fix does. e.g., `I'm attempting to fix #93 by moving authentication to a new service`.
+   In the body of the pull request, **reference the issue you want to fix** using GitHub's [keywords for closing issues](https://help.github.com/articles/closing-issues-via-commit-messages/#keywords-for-closing-issues) and describe what the fix does. e.g., `I'm attempting to fix #93 by moving authentication to a new service`. See [Closing an Issue via Pull Request](https://github.com/blog/1506-closing-issues-via-pull-requests) for details.
 
 5. Once a pull request is reviewed and merged to `master`, the issue referenced in the pull request will be automatically closed.
 
