@@ -15,3 +15,13 @@ Fixing an Issue
 ***
 
    **Note:** As with pulls on local machines, a pull request may not be readily available for automatic merging depending on the activity on `master` since branching out. See [Resolving merge conflicts](https://help.github.com/articles/resolving-merge-conflicts/) or [Resolving merge conflicts from the command line](https://help.github.com/articles/resolving-a-merge-conflict-from-the-command-line/)
+
+Handling Pull Requests
+-------
+Pull requests are GitHub's way of keeping the master branch of the project clean. The basic idea is that **everything on the master branch should be ready for deployment**. To keep `master` clean,
+
+1. Each pull request must be reviewed before being merged into `master`.
+2. A developer cannot review (or merge) his own pull request.
+3. Apart from reviewing diffs, test changes on local machine to make sure nothing else was broken by the diff
+4. Merging pull requests can be done in GitHub (by clicking the merge pull request button) or on the local machine (by performing a manual merge of the branch).
+5. If local changes are made on the pull request branch, push these commits to the remote before merging them to master. If the branch on remote is behind the local branch merged into master, its corresponding pull request cannot be closed.
