@@ -1,6 +1,6 @@
 Fixing an Issue
 -------
-1. Once an issue is assigned, **branch out of master**. GitHub encourages creating concise but descriptive branch names (e.g., `refactor-authentication`, `google-analytics`, `make-retina-avatars`) so others can see what you're working on but make sure you reference the issue you're working on (e.g. `#93-refactor-authentication`).
+1. Once an issue is assigned, **branch out of master**. GitHub encourages creating concise but descriptive branch names (e.g., `refactor-authentication`, `google-analytics`, `make-retina-avatars`) so others can see what you're working on but make sure you reference the issue you're working on. Prefix the identifier for the project you're working on (i.e. `MM-93-refactor-authentication` in the Mystery Manila project).
 
 2. Work on your new branch and **add commits**. See [guidelines for making commit messages](#).
 
